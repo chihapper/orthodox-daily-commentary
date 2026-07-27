@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Orthodox Daily — Privacy Policy</title>
+<title>Lampada — Privacy Policy</title>
 <style>
   body { font-family: Georgia, 'Times New Roman', serif; max-width: 720px; margin: 2rem auto;
          padding: 0 1.25rem; line-height: 1.6; color: #2b2017; background: #fbf6ec; }
@@ -14,44 +14,69 @@
 </style>
 </head>
 <body>
-<h1>Privacy Policy — Orthodox Daily</h1>
-<p class="date">Last updated: June 2026</p>
+<h1>Privacy Policy — Lampada</h1>
+<p class="date">Last updated: July 2026 · Applies to Lampada (previously published as “Orthodox Daily”)</p>
 
-<p>Orthodox Daily is built to respect your privacy. The app has <strong>no accounts, no logins, no
-analytics, no advertising, and no tracking.</strong> We do not operate a server that stores your
-data, and we do not collect, sell, or share personal information.</p>
+<p>Lampada is built to respect your privacy. The app has <strong>no accounts, no logins, no
+analytics, no advertising, and no tracking.</strong> Nearly everything you do stays on your
+device. The one exception — requests you make to the AI Fasting Kitchen — is described plainly
+below.</p>
 
 <h2>What stays on your device</h2>
-<p>Everything you do in the app is stored <strong>locally on your device</strong> and never sent to us:</p>
+<p>All of the following is stored <strong>locally on your device</strong> and is never sent to us:</p>
 <ul>
   <li>Your settings (appearance, text size, reminders, widget, prayer/troparia options).</li>
+  <li>Your confession-preparation notes and daily streak — these <strong>never leave your device</strong>.</li>
+  <li>Your saved Cookbook, weekly meal plans, shopping-list checkmarks, and food preferences.</li>
+  <li>A short on-device history of your recent AI recipe generations, kept so the Kitchen can
+      show your latest results and help diagnose problems. It is capped, overwritten as you
+      keep cooking, and never uploaded.</li>
   <li>Reminder notifications, which are scheduled and delivered <strong>on-device</strong>.</li>
-  <li>Your Anthropic API key, if you choose to add one for AI features — it is kept in the device's
-      secure keychain and is used only to call Anthropic directly.</li>
 </ul>
-<p>The daily calendar, fasting rules, Scripture readings, and prayers are <strong>bundled in the app
-and work fully offline.</strong></p>
+<p>The daily calendar, fasting rules, Scripture readings, and prayers are <strong>bundled in the
+app and work fully offline.</strong></p>
 
-<h2>Network connections the app makes</h2>
-<p>The app contacts a few third parties only to fetch content — never to send personal data:</p>
+<h2>The exception: AI Kitchen requests</h2>
+<p>When you ask the Fasting Kitchen to generate something — recipes, a weekly plan, a pantry
+dinner, or an adaptation — the text needed to answer you is sent over the network. That
+includes your request, your saved food preferences (tastes, allergies, household size), any
+pantry items you typed, and the day's fasting rule. If you're prompting an AI, that content
+can't stay on the device — so here is exactly where it goes:</p>
 <ul>
-  <li><strong>Patristic commentary and Father icons</strong> are fetched from a public static host
-      and cached on your device.</li>
+  <li>The request is sent to <strong>our server</strong> (a Cloudflare Worker), which forwards it to
+      <strong>Anthropic's API</strong> to generate the answer.</li>
+  <li>You are identified only by a <strong>random anonymous identifier</strong> created on your device —
+      never a name, email, or account. It exists so free-trial and fair-use limits work and so
+      your Premium subscription can be verified.</li>
+  <li><strong>We do not store the content</strong> of your requests or the generated recipes on our
+      servers. Our server keeps brief <strong>technical logs</strong> (timestamps, the request type,
+      an abbreviated anonymous identifier, response status, and size measures) for roughly
+      three days, for debugging and abuse prevention — these logs contain no request text and
+      no recipes.</li>
+  <li>Anthropic processes the request under
+      <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>; under
+      Anthropic's commercial API terms, this content is not used to train its models.</li>
+</ul>
+
+<h2>Subscriptions</h2>
+<p>Lampada Premium is purchased through <strong>Apple</strong>; Apple handles all payment details, and
+we never see your name, card, or Apple&nbsp;ID. To verify an active subscription the app uses
+<strong>RevenueCat</strong>, which processes an anonymous purchase record (the same random identifier
+plus Apple's purchase receipt) under
+<a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
+
+<h2>Other network connections</h2>
+<p>The app contacts a few sources only to fetch content — never to send personal data:</p>
+<ul>
+  <li><strong>Patristic commentary and Father icons</strong> are fetched from a public static host and
+      cached on your device.</li>
   <li><strong>Lives of the Saints and related images</strong> are fetched from the Orthodox Church in
       America (oca.org), used with permission and shown with attribution.</li>
-  <li><strong>AI features</strong> (optional): when you tap an AI action — an AI summary of the
-      Fathers' commentary, or AI recipe ideas in the Fasting Kitchen — the relevant text is sent to
-      <strong>Anthropic's API</strong> to generate a response, using the API key configured on the
-      device. Nothing is sent to any server operated by us. Anthropic's handling of that request is
-      governed by Anthropic's own privacy policy.</li>
-  <li><strong>Recipe photos</strong> (optional): the Fasting Kitchen may fetch stock images from an
-      image service to illustrate ingredients.</li>
 </ul>
-<p>These requests carry only what's needed to load content or generate a result; they do not include
-your name, contacts, location, or any identifier we create.</p>
 
 <h2>Children's privacy</h2>
-<p>The app is suitable for all ages and collects no personal information from anyone, including children.</p>
+<p>The app is suitable for all ages and collects no personal information from anyone, including
+children.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the updated version will be posted here with a new date.</p>
